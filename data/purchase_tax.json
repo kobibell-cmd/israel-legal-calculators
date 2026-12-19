@@ -1,0 +1,8 @@
+{
+  "checked": "2026-12-18",
+  "valid": ["2025-01-16", "2028-01-15"],
+  "single_apartment_brackets_ils": [[1978745, 0], [2347040, 3.5], [6055070, 5], [20183565, 8], [null, 10]],
+  "additional_apartment_brackets_ils": [[6055070, 8], [null, 10]],
+  "note": "[upper bound, percent]; null = no upper bound",
+  "sources": {"single": "https://www.gov.il/he/service/real_eatate_taxsimulator", "additional": ["https://www.madlan.co.il/blog/?p=88782", "https://www.nadlancenter.co.il/article/5161"]}
+}

@@ -1,0 +1,8 @@
+{
+  "checked": "2026-12-18",
+  "severance": {"rule": "one monthly salary per year of employment, pro rata for part of a year", "law": "חוק פיצויי פיטורים, התשכ״ג־1963, סעיפים 1(א), 12(א), 14", "sources": ["https://www.btl.gov.il/Laws1/00_0040_000000.pdf"]},
+  "wage_delay": {"first_week_pct": 5, "each_further_week_pct": 10, "law": "חוק הגנת השכר, התשי״ח־1958", "sources": ["https://www.kolzchut.org.il/he/פיצויי_הלנת_שכר", "https://www.workrights.co.il/פיצויי-הלנת-שכר"]},
+  "overtime": {"weekday_first_2h_pct": 125, "weekday_from_3rd_h_pct": 150, "rest_day_regular_h_pct": 150, "rest_day_first_2_overtime_h_pct": 175, "rest_day_from_3rd_overtime_h_pct": 200, "law": "חוק שעות עבודה ומנוחה, התשי״א־1951", "sources": ["https://www.kolzchut.org.il/he/גמול_עבור_שעות_נוספות", "https://www.bizportal.co.il/additives/431/global-overtime.html"]},
+  "recuperation": {"daily_rate_private_ils": 451.5, "days_by_seniority": [[1,5],[2,6],[3,6],[4,7],[11,8],[16,9],[20,10]], "note": "days_by_seniority: [from year, days]; private sector extension order", "sources": ["https://www.kolzchut.org.il/he/דמי_הבראה", "https://www.chamber.org.il/serviceslobby/legal/1856/163015/"]},
+  "notice": {"monthly": "months 1-6: 1 day per month; months 7-12: 6 days + 2.5 days per month after the sixth; after a year: one month", "hourly": "year 1: 1 day per month; year 2: 14 days + 1 day per 2 months; year 3: 21 days + 1 day per 2 months; after 3 years: one month", "law": "חוק הודעה מוקדמת לפיטורים ולהתפטרות, התשס״א־2001", "sources": ["https://www.kolzchut.org.il/he/הודעה_מוקדמת_לפני_פיטורים", "https://www.bizportal.co.il/additives/1284/notice-period.html"]}
+}

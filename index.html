@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מחשבונים משפטיים פתוחים לפי הדין בישראל</title>
+<meta name="description" content="פונקציות ונתונים פתוחים לחישוב פיצויי פיטורים, הלנת שכר, שעות נוספות, דמי הבראה, הודעה מוקדמת ומס רכישה, עם מקור לכל שיעור.">
+<style>body{font-family:system-ui,Arial;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6}label{display:block;margin:.4rem 0}input{width:9rem}output{font-weight:bold}section{border-top:1px solid #ddd;padding:.8rem 0}</style>
+</head><body>
+<h1>מחשבונים משפטיים פתוחים לפי הדין בישראל</h1>
+<p>קוד פתוח (MIT) ונתונים פתוחים (CC BY 4.0). כל שיעור מגיע עם המקור שלו בקבצי הנתונים. החישוב הוא הערכה ואינו ייעוץ משפטי.</p>
+<section><h2>פיצויי פיטורים</h2>
+<label>שכר חודשי <input id="s1" type="number" value="12000"></label><label>שנות עבודה <input id="s2" type="number" step="0.1" value="5"></label>
+<p>פיצויים: <output id="so"></output> ש״ח · <a href="https://kobibell.com/machshevon-pitzuei-piturim.html">מחשבון מלא והסבר</a></p></section>
+<section><h2>פיצויי הלנת שכר</h2>
+<label>סכום שלא שולם <input id="w1" type="number" value="10000"></label><label>שבועות איחור <input id="w2" type="number" value="4"></label>
+<p>פיצוי: <output id="wo"></output> ש״ח · <a href="https://kobibell.com/machshevon-halanat-sachar.html">מחשבון מלא והסבר</a></p></section>
+<section><h2>מס רכישה לדירה יחידה</h2>
+<label>מחיר הדירה <input id="p1" type="number" value="3000000"></label>
+<p>מס משוער: <output id="po"></output> ש״ח · <a href="https://kobibell.com/machshevon-mas-rechisha.html">מחשבון מלא והסבר</a></p></section>
+<p>מקור הקוד והנתונים: המאגר israel-legal-calculators בגיטהאב. מתוחזק על ידי <a href="https://kobibell.com/">קובי בל חברת עורכי דין</a>.</p>
+<script src="src/calculators.js"></script>
+<script>
+const C=IsraelLegalCalc,f=n=>Number(n).toLocaleString('he-IL');let P;
+fetch('data/purchase_tax.json').then(r=>r.json()).then(j=>{P=j;run()});
+function v(id){return Number(document.getElementById(id).value)||0}
+function run(){so.value=f(C.severance(v('s1'),v('s2')));wo.value=f(C.wageDelay(v('w1'),v('w2')));if(P)po.value=f(C.purchaseTax(v('p1'),P.single_apartment_brackets_ils))}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',run));run();
+</script>
+</body></html>

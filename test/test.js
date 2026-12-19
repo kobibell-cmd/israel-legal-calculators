@@ -1,0 +1,10 @@
+const C = require("../src/calculators.js"), assert = require("assert");
+const L = require("../data/labor.json"), P = require("../data/purchase_tax.json");
+assert.strictEqual(C.severance(12000, 5), 60000);
+assert.strictEqual(C.severance(10000, 3.5), 35000);
+assert.strictEqual(C.wageDelayPct(20), 195);
+assert.strictEqual(C.wageDelay(10000, 20), 19500);
+assert.strictEqual(C.recuperation(12, L.recuperation.daily_rate_private_ils, L.recuperation.days_by_seniority), 3612);
+assert.strictEqual(C.noticeDaysMonthly(9), 13.5);
+assert.strictEqual(C.purchaseTax(1978745, P.single_apartment_brackets_ils), 0);
+console.log("ok", C.purchaseTax(3000000, P.single_apartment_brackets_ils));
