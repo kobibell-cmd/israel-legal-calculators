@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kobibell-cmd.github.io/israel-legal-calculators/sitemap.xml
