@@ -62,3 +62,7 @@ Maintained by [Kobi Bell Law Firm](https://kobibell.com/), Modiin and Tel Aviv. 
 - [מחולל מכתב דרישה למעסיק: תלושי שכר וגמר חשבון](https://kobibell-cmd.github.io/israel-legal-calculators/tools/michtav-drisha-lemaasik-gmar-cheshbon.html), full explanation: https://kobibell.com/michtav-drisha-lemaasik-gmar-cheshbon.html
 - [מחולל מכתב התראה על הפרת הסכם שכירות](https://kobibell-cmd.github.io/israel-legal-calculators/tools/michtav-hafarat-schirut.html), full explanation: https://kobibell.com/michtav-hafarat-schirut.html
 - [מחולל מכתב התראה לקבלן על ליקויים ואיחור](https://kobibell-cmd.github.io/israel-legal-calculators/tools/michtav-hatraa-lekablan.html), full explanation: https://kobibell.com/michtav-hatraa-lekablan.html
+
+## Israeli civil and administrative rulings digest (open data)
+
+338 Hebrew summaries of court rulings and quasi-judicial decisions, by field, each linked to the full analysis on kobibell.com: [browse](https://kobibell-cmd.github.io/israel-legal-calculators/rulings/), [CSV](data/rulings_digest.csv), [JSON](data/rulings_digest.json). Summaries by Kobi Bell Law Firm, CC BY 4.0.
