@@ -34,3 +34,31 @@ Results are estimates, not legal advice. Rates change; open an issue with the of
 Code: MIT. Data: CC BY 4.0.
 
 Maintained by [Kobi Bell Law Firm](https://kobibell.com/), Modiin and Tel Aviv. Full calculators with explanations: [kobibell.com calculators](https://kobibell.com/machshevon-ma-magia-lamefutar.html).
+
+## All calculators and legal tools (live, Hebrew)
+
+- [סורק דגלים אדומים לחוזה לפני חתימה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/bdikat-dgalim-adumim-bechozim.html), full explanation: https://kobibell.com/bdikat-dgalim-adumim-bechozim.html
+- [בדיקת מועד: עוד אפשר להתנגד לצוואה?](https://kobibell-cmd.github.io/israel-legal-calculators/tools/bdikat-hitnagdut-latzavaa-od-efshar.html), full explanation: https://kobibell.com/bdikat-hitnagdut-latzavaa-od-efshar.html
+- [בדיקת פטור ממס שבח](https://kobibell-cmd.github.io/israel-legal-calculators/tools/bdikat-ptor-mas-shevach.html), full explanation: https://kobibell.com/bdikat-ptor-mas-shevach.html
+- [בדיקת זימון לשימוע](https://kobibell-cmd.github.io/israel-legal-calculators/tools/bdikat-zimun-leshimua.html), full explanation: https://kobibell.com/bdikat-zimun-leshimua.html
+- [מחשבון דמי הבראה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-dmei-havraa.html), full explanation: https://kobibell.com/machshevon-dmei-havraa.html
+- [מחשבון הלנת שכר](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-halanat-sachar.html), full explanation: https://kobibell.com/machshevon-halanat-sachar.html
+- [מחשבון היטל השבחה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-heitel-hashbacha.html), full explanation: https://kobibell.com/machshevon-heitel-hashbacha.html
+- [מחשבון מועד להתנגדות לתוכנית בנייה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-hitnagdut-letochnit.html), full explanation: https://kobibell.com/machshevon-hitnagdut-letochnit.html
+- [מחשבון התיישנות: עד מתי אפשר לתבוע](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-hityashnut-tviaa.html), full explanation: https://kobibell.com/machshevon-hityashnut-tviaa.html
+- [מחשבון הודעה מוקדמת](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-hodaa-mukdemet.html), full explanation: https://kobibell.com/machshevon-hodaa-mukdemet.html
+- [מחשבון פיצוי על איחור במסירה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-ichur-mesira.html), full explanation: https://kobibell.com/machshevon-ichur-mesira.html
+- [מחשבון איזון משאבים](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-izun-mashabim.html), full explanation: https://kobibell.com/machshevon-izun-mashabim.html
+- [מה מגיע לעובד שפוטר](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-ma-magia-lamefutar.html), full explanation: https://kobibell.com/machshevon-ma-magia-lamefutar.html
+- [מחשבון מס רכישה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-mas-rechisha.html), full explanation: https://kobibell.com/machshevon-mas-rechisha.html
+- [מחשבון מס שבח](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-mas-shevach.html), full explanation: https://kobibell.com/machshevon-mas-shevach.html
+- [מחשבון מועדים להגשה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-moadim.html), full explanation: https://kobibell.com/machshevon-moadim.html
+- [מחשבון פדיון חופשה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-pidyon-chufsha.html), full explanation: https://kobibell.com/machshevon-pidyon-chufsha.html
+- [מחשבון פיצויי פיטורים](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-pitzuei-piturim.html), full explanation: https://kobibell.com/machshevon-pitzuei-piturim.html
+- [מחשבון מועד לרשות ערעור בבית הדין לעבודה](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-rashut-erur-avoda.html), full explanation: https://kobibell.com/machshevon-rashut-erur-avoda.html
+- [מחשבון שעות נוספות](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-shaot-nosafot.html), full explanation: https://kobibell.com/machshevon-shaot-nosafot.html
+- [מחשבון ירושה על פי דין](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-yerusha.html), full explanation: https://kobibell.com/machshevon-yerusha.html
+- [מחשבון מועדים ביישוב סכסוך](https://kobibell-cmd.github.io/israel-legal-calculators/tools/machshevon-yishuv-sichsuch.html), full explanation: https://kobibell.com/machshevon-yishuv-sichsuch.html
+- [מחולל מכתב דרישה למעסיק: תלושי שכר וגמר חשבון](https://kobibell-cmd.github.io/israel-legal-calculators/tools/michtav-drisha-lemaasik-gmar-cheshbon.html), full explanation: https://kobibell.com/michtav-drisha-lemaasik-gmar-cheshbon.html
+- [מחולל מכתב התראה על הפרת הסכם שכירות](https://kobibell-cmd.github.io/israel-legal-calculators/tools/michtav-hafarat-schirut.html), full explanation: https://kobibell.com/michtav-hafarat-schirut.html
+- [מחולל מכתב התראה לקבלן על ליקויים ואיחור](https://kobibell-cmd.github.io/israel-legal-calculators/tools/michtav-hatraa-lekablan.html), full explanation: https://kobibell.com/michtav-hatraa-lekablan.html

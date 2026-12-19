@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://kobibell.com/machshevon-yishuv-sichsuch.html"><title>מחשבון מועדים ביישוב סכסוך | קובי בל חברת עורכי דין</title>
+<link rel="stylesheet" href="https://kobibell.com/assets/site.css?v=8c98c310bf">
+<style>body{background:#fff;margin:0;padding:14px}.embed-h{margin:0 0 10px;font-size:1.15rem}.embed-credit{margin:12px 0 0;font-size:.85rem;color:#555}.embed-credit a{color:#16302A;font-weight:600}</style>
+</head><body class="embed"><h1 class="embed-h">מחשבון מועדים ביישוב סכסוך</h1><form class="calc" data-kind="yishuv" data-name="מחשבון מועדים ביישוב סכסוך" novalidate><div class="calc-in"><div class="cf"><label for="start">תאריך הגשת הבקשה ליישוב סכסוך</label><input id="start" name="start" type="date" required></div><fieldset class="cf"><legend>האם יחידת הסיוע האריכה את התקופה?</legend><div class="crs"><label class="cr"><input type="radio" name="ext" value="no"><span>לא</span></label><label class="cr"><input type="radio" name="ext" value="yes"><span>כן, בעוד 15 ימים</span></label></div></fieldset></div><div class="calc-out" aria-live="polite"></div><p class="calc-disc">החישוב כללי ומשוער, לפי הכללים שבחוק, ואינו ייעוץ משפטי. כל מקרה נבדק לגופו.</p><p class="trust-strip"><span class="stars" aria-hidden="true">★★★★★</span> ״עו״ד קובי בל מקצועי מאוד, אדיב ונתן מענה מהיר בתחום דיני עבודה. מומלץ מאוד״ · יוסי נ., לקוח בגוגל, 2023</p><p class="calc-cta"><a class="btn btn-brass" href="https://wa.me/972545427765?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%D7%B4%D7%9E%D7%97%D7%A9%D7%91%D7%95%D7%9F%20%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D%20%D7%91%D7%99%D7%99%D7%A9%D7%95%D7%91%20%D7%A1%D7%9B%D7%A1%D7%95%D7%9A%D7%B4%20%D7%91%D7%90%D7%AA%D7%A8%20kobibell.com%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%95%D7%97%D7%97%20%D7%A2%D7%9C%20%D7%94%D7%9E%D7%A7%D7%A8%D7%94%20%D7%A9%D7%9C%D7%99." target="_blank" rel="noopener">שלחו את התוצאה בוואטסאפ</a><a class="btn btn-dark" href="tel:+972545427765">התקשרו</a></p><p class="calc-reas">שליחת התוצאה בוואטסאפ אינה מחייבת. ייעוץ ראשוני בטלפון, ללא התחייבות.</p></form>
+<p class="embed-credit">מחשבון של <a href="https://kobibell.com/machshevon-yishuv-sichsuch.html?utm_source=github&amp;utm_medium=calculator" target="_blank" rel="noopener">קובי בל חברת עורכי דין</a>, ייצוג בכל הארץ | kobibell.com</p>
+<script>/* Calculators on kobibell.com (data/tools.json). Each form has data-kind; results are computed live in the browser, nothing is sent anywhere. */
+(function () {
+  var DAY = 864e5, WD = ["ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי", "שבת"];
+  function $(f, id) { return f.querySelector("[name=" + id + "]"); }
+  function val(f, id) { var e = $(f, id); if (!e) return ""; if (e.type === "radio") { var c = f.querySelector("[name=" + id + "]:checked"); return c ? c.value : ""; } return e.value; }
+  function num(f, id) { var v = parseFloat(String(val(f, id)).replace(/[^\d.]/g, "")); return isNaN(v) ? NaN : v; }
+  function date(f, id) { var v = val(f, id); if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return null; var p = v.split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
+  function today() { var n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())); }
+  function addDays(d, n) { return new Date(d.getTime() + n * DAY); }
+  function addMonths(d, n) { var y = d.getUTCFullYear(), m = d.getUTCMonth() + n, day = d.getUTCDate(); var last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate(); return new Date(Date.UTC(y, m, Math.min(day, last))); }
+  function days(a, b) { return Math.round((b - a) / DAY); }
+  function fmtD(d) { return d.getUTCDate() + "." + (d.getUTCMonth() + 1) + "." + d.getUTCFullYear() + " (יום " + WD[d.getUTCDay()] + ")"; }
+  function money(n) { return Math.round(n).toLocaleString("he-IL") + "\u00a0₪"; }
+  function fix(n, k) { return (Math.round(n * Math.pow(10, k)) / Math.pow(10, k)).toLocaleString("he-IL"); }
+  /* months between two dates: whole calendar months plus the remaining days as a share of 30 */
+  function months(a, b) { var m = 0; while (addMonths(a, m + 1) <= b) m++; return m + days(addMonths(a, m), b) / 30; }
+  function wholeMonths(a, b) { var m = 0; while (addMonths(a, m + 1) <= b) m++; return m; }
+  function box(main, rows, note) {
+    return '<p class="calc-main">' + main + "</p>" + (rows && rows.length ? '<ul class="calc-rows">' + rows.map(function (r) { return "<li><span>" + r[0] + "</span><b>" + r[1] + "</b></li>"; }).join("") + "</ul>" : "") + (note ? '<p class="calc-note">' + note + "</p>" : "");
+  }
+  var ask = "מלאו את הפרטים, והתוצאה תופיע כאן.";
+
+  var K = {};
+
+  K.moadim = function (f) {
+    var o = f.querySelector("[name=type] option:checked"), d = date(f, "start");
+    if (!o || !o.value || !d) return ask;
+    var n = +o.dataset.n, u = o.dataset.u, end = u === "d" ? addDays(d, n) : u === "m" ? addMonths(d, n) : addMonths(d, 12 * n);
+    var left = days(today(), end), unit = u === "d" ? "ימים" : u === "m" ? "חודשים" : (n === 1 ? "שנה" : "שנים");
+    var status = left > 0 ? "נשארו " + left + " ימים" : left === 0 ? "המועד האחרון הוא היום" : "המועד עבר לפני " + (-left) + " ימים";
+    var rows = [["התקופה", (n === 1 && u === "y" ? "שנה" : n + " " + unit)], ["מצב", status]];
+    if (end.getUTCDay() === 5 || end.getUTCDay() === 6) rows.push(["שימו לב", "היום האחרון חל בסוף שבוע. אל תשאירו את ההגשה ליום האחרון"]);
+    var iso = end.toISOString().slice(0, 10), lbl = (o.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80);
+    return box("המועד האחרון: <b>" + fmtD(end) + "</b>", rows, o.dataset.note) + '<p class="calc-cta"><button type="button" class="btn btn-dark kb-ics" data-ics-date="' + iso + '" data-ics-title="מועד אחרון להגשה: ' + lbl.replace(/"/g, "") + '">שמור תזכורת ביומן (.ics)</button></p>';
+  };
+
+  /* 16.12.2026: stage check for an objection to a probate or inheritance order. 14 days from publication (Ministry of Justice guide), then a request to extend; after the order, section 72 of the Succession Law. */
+  K.tzavaa = function (f) {
+    var s = val(f, "status"), d = date(f, "start");
+    if (!s) return ask;
+    if (s === "order") return box("הצו כבר ניתן: אפשר לבקש מבית המשפט שנתן אותו <b>לתקן או לבטל</b> אותו, לפי סעיף 72 לחוק הירושה", [["הצעד", "בקשה לתיקון או לביטול הצו"]], "בית המשפט רשאי שלא לדון בעובדות או בטענות שאפשר היה להעלות במועד סביר קודם, ולכן לא מחכים. פנו לעורך דין היום.");
+    if (s === "late") return box("הזמן הרגיל עבר, אבל <b>ההתנגדות עדיין אפשרית כל עוד לא ניתן הצו</b>", [["הצעד", "התנגדות יחד עם בקשה להארכת מועד"]], "לפי מדריך משרד המשפטים, אחרי 14 יום מהפרסום מגישים בקשה להארכת מועד להגשת ההתנגדות. סעיף 67 מאפשר להתנגד כל עוד לא ניתן הצו. פנו לעורך דין היום.");
+    if (!d) return ask;
+    var end = addDays(d, 14), left = days(today(), end);
+    var st = left > 0 ? "נשארו " + left + " ימים" : left === 0 ? "המועד האחרון הוא היום" : "המועד הרגיל עבר לפני " + (-left) + " ימים";
+    return box("ההתנגדות מוגשת בתוך 14 יום מהפרסום, כלומר עד <b>" + fmtD(end) + "</b>", [["יום הפרסום", fmtD(d)], ["מצב", st]], "לפי מדריך משרד המשפטים, 14 יום ממועד הפרסום. לפי סעיף 67 לחוק הירושה בית המשפט קובע זמן שלא יפחת משבועיים, והמועד שבהודעה הוא המחייב.");
+  };
+
+  K.pitzuim = function (f) {
+    var s = num(f, "salary"), a = date(f, "start"), b = date(f, "end");
+    if (!(s > 0) || !a || !b || b <= a) return ask;
+    var dd = days(a, b), yrs = dd / 365.25, wm = wholeMonths(a, b);
+    var sen = Math.floor(wm / 12) + " שנים ו־" + (wm % 12) + " חודשים";
+    if (yrs < 1) return box("לפי הנתונים, הוותק <b>פחות משנה</b>. ככלל, הזכות לפיצויי פיטורים מתחילה אחרי שנת עבודה אחת.", [["ותק", sen]], "יש מקרים חריגים, למשל עבודה עונתית או פיטורים שנועדו למנוע את הזכאות. כדאי לבדוק.");
+    return box("פיצויי פיטורים משוערים: <b>" + money(s * yrs) + "</b>", [["ותק", sen + " (" + fix(yrs, 2) + " שנים)"], ["שכר קובע לחודש", money(s)]], "החישוב מתאים לעובד בשכר חודשי: שכר חודש לכל שנת עבודה, וחלק יחסי משנה. מהסכום מקזזים את מה שנצבר בקופת הפיצויים, ובהסדר לפי סעיף 14 ההפרשות באות במקום הפיצויים.");
+  };
+
+  K.hodaa = function (f) {
+    var t = val(f, "kind"), a = date(f, "start"), b = date(f, "end");
+    if (!t || !a || !b || b <= a) return ask;
+    var m = wholeMonths(a, b), r;
+    if (t === "monthly") r = m >= 12 ? null : (m < 6 ? m : 6 + 2.5 * (m - 6));
+    else r = m >= 36 ? null : m < 12 ? m : m < 24 ? 14 + Math.floor((m - 12) / 2) : 21 + Math.floor((m - 24) / 2);
+    var main = r === null ? "הודעה מוקדמת: <b>חודש ימים</b>" : "הודעה מוקדמת: <b>" + fix(r, 1) + " ימים</b>";
+    return box(main, [["חודשי עבודה מלאים", String(m)], ["סוג העסקה", t === "monthly" ? "שכר חודשי" : "שכר שעתי או יומי"]], "הימים הם ימים קלנדריים. אותה חובה חלה גם על עובד שמתפטר. מעסיק שלא נתן הודעה מוקדמת משלם פיצוי בגובה השכר הרגיל לתקופה שלגביה לא ניתנה ההודעה.");
+  };
+
+  K.halana = function (f) {
+    var w = num(f, "wage"), mv = val(f, "month"), paid = val(f, "paid") ? date(f, "paid") : today();
+    if (!(w > 0) || !/^\d{4}-\d{2}$/.test(mv) || !paid) return ask;
+    var p = mv.split("-"), due = new Date(Date.UTC(+p[0], +p[1], 1)), late = days(due, paid);
+    if (late <= 8) return box("לפי הנתונים <b>אין הלנה</b>: השכר שולם עד היום התשיעי שאחרי מועד התשלום.", [["מועד התשלום", fmtD(due)]], "");
+    var weeks = Math.ceil(late / 7), pct = 5 + 10 * (weeks - 1);
+    return box("פיצויי הלנת שכר לפי החוק: <b>" + money(w * pct / 100) + "</b>", [["מועד התשלום", fmtD(due)], ["ימי איחור", String(late)], ["שיעור הפיצוי", pct + "% מהשכר המולן"]], "5% בעד השבוע הראשון ו־10% בעד כל שבוע נוסף או חלק ממנו, מהשכר ברוטו. בית הדין לעבודה רשאי להקטין או לבטל את הפיצוי, למשל בטעות כנה או במחלוקת אמיתית על החוב. כשהשכר שולם באיחור, תובעים את פיצויי ההלנה בתוך 60 ימים מהתשלום.");
+  };
+
+  K.nosafot = function (f) {
+    var w = num(f, "wage"), h = num(f, "hours"), n = num(f, "days");
+    if (!(w > 0) || !(h > 0) || !(n > 0)) return ask;
+    var h125 = Math.min(h, 2), h150 = Math.max(h - 2, 0), perDay = w * (h125 * 1.25 + h150 * 1.5);
+    return box("תשלום על השעות הנוספות: <b>" + money(perDay * n) + "</b>", [["ליום עבודה", money(perDay)], ["שעות ב־125%", fix(h125 * n, 1)], ["שעות ב־150%", fix(h150 * n, 1)]], "השעתיים הנוספות הראשונות בכל יום ב־125% מהשכר הרגיל, וכל שעה נוספת אחריהן ב־150%. עבודה ביום המנוחה השבועי מזכה ב־150% לפחות. כשמשולם גמול גלובלי, בודקים אם הוא מכסה את השעות שעבדתם בפועל.");
+  };
+
+  /* 3.12.2026: vacation redemption, recuperation pay and the dismissed-worker guide. Sources: kolzchut.org.il (vacation redemption,
+     recuperation pay 2026: 451.5 NIS per day in the private sector, updated 18.8.2026; days by seniority 5/6/6/7..10). */
+  K.pidyon = function (f) {
+    var w = num(f, "wage"), d = num(f, "days"), wk = val(f, "week");
+    if (!(w > 0) || !(d > 0) || !wk) return ask;
+    var per = w / (wk === "5" ? 21.67 : 25);
+    return box("פדיון חופשה משוער: <b>" + money(per * d) + "</b>", [["שווי יום חופשה", money(per)], ["ימי חופשה שלא נוצלו", fix(d, 1)], ["שבוע עבודה", wk + " ימים"]], "שווי היום הוא השכר החודשי חלקי " + (wk === "5" ? "21.67" : "25") + " כשצוברים ימי חופשה נטו. כשהצבירה בימים קלנדריים מחלקים ב־30, ובשכר משתנה מחשבים לפי שלושת החודשים המלאים ביותר ב־12 החודשים האחרונים.");
+  };
+
+  K.havraa = function (f) {
+    var y = num(f, "year"), m = num(f, "months"), pct = num(f, "pct"), rate = num(f, "rate");
+    if (!(y >= 1)) return ask;
+    if (!(m > 0)) m = 12; if (m > 12) m = 12; if (!(pct > 0)) pct = 100; if (!(rate > 0)) rate = 451.5;
+    y = Math.floor(y);
+    var base = y <= 1 ? 5 : y <= 3 ? 6 : y <= 10 ? 7 : y <= 15 ? 8 : y <= 19 ? 9 : 10, d = base * m / 12 * pct / 100;
+    return box("דמי הבראה משוערים: <b>" + money(d * rate) + "</b>", [["ימי הבראה לפי הוותק", fix(base, 1) + " ימים בשנה"], ["ימים לתשלום", fix(d, 2)], ["תעריף ליום", money(rate)]], "התעריף בשדה הוא 451.5 ש״ח ליום, התעריף במגזר הפרטי לשנת 2026. הזכות מתחילה אחרי שנת עבודה אחת, והחישוב מתאים לעובד במגזר הפרטי. בענפים מסוימים ולעובדי קבלן חלים תנאים מיטיבים יותר.");
+  };
+
+  K.mufatar = function (f) {
+    var how = val(f, "how"), y = num(f, "years");
+    if (!how || !(y >= 0)) return ask;
+    var L = function (u, t) { return '<a href="https://kobibell.com/' + u + '.html">' + t + "</a>"; }, rows = [], sev = how === "fired" || how === "worse";
+    rows.push(["פיצויי פיטורים", y < 1 ? "ככלל הזכות מתחילה אחרי שנת עבודה אחת. " + L("machshevon-pitzuei-piturim", "בדיקה במחשבון") : sev ? "מגיעים. " + L("machshevon-pitzuei-piturim", "חישוב במחשבון") : "מי שהתפטר מרצונו אינו זכאי ככלל, אלא בנסיבות שהחוק קובע. " + L("machshevon-pitzuei-piturim", "בדיקה")]);
+    rows.push(["הודעה מוקדמת", "המעסיק חייב בה, או בתשלום במקומה. " + L("machshevon-hodaa-mukdemet", "חישוב במחשבון")]);
+    rows.push(["פדיון חופשה", "מגיע על ימי חופשה שנצברו ולא נוצלו. " + L("machshevon-pidyon-chufsha", "חישוב במחשבון")]);
+    rows.push(["דמי הבראה", y < 1 ? "הזכות מתחילה אחרי שנת עבודה אחת" : "מגיעים על הימים שלא שולמו. " + L("machshevon-dmei-havraa", "חישוב במחשבון")]);
+    rows.push(["שעות נוספות", "אם עבדתם מעבר לשעות הרגילות ולא שולם. " + L("machshevon-shaot-nosafot", "חישוב במחשבון")]);
+    rows.push(["הלנת שכר", "אם השכר או הפיצויים שולמו באיחור. " + L("machshevon-halanat-sachar", "חישוב במחשבון")]);
+    return box(sev ? "לפי הנתונים, נבדקות <b>שש זכויות</b> שמגיעות בסיום העבודה" : "לפי הנתונים, נבדקות <b>שש זכויות</b> בסיום העבודה, ופיצויי הפיטורים תלויים בנסיבות", rows, "הרשימה כללית. עובד שפוטר זכאי גם לשימוע לפני הפיטורים, ומעסיק שלא שילם במועד חשוף לפיצוי על הלנה.");
+  };
+
+  K.ichur = function (f) {
+    var reg = val(f, "regime"), rent = num(f, "rent"), a = date(f, "due"), b = val(f, "actual") ? date(f, "actual") : today();
+    if (!reg || !(rent > 0) || !a || !b) return ask;
+    if (b <= a) return box("לפי התאריכים <b>אין איחור</b>.", [], "");
+    var m = months(a, b), dd = days(a, b), rows = [["משך האיחור", dd + " ימים (כ־" + fix(m, 1) + " חודשים)"]], t = 0;
+    if (reg === "new") {
+      if (m <= 1) return box("בחוזה שנחתם מ־7.7.2022 <b>אין פיצוי על החודש הראשון</b> של האיחור.", rows, "");
+      var t1 = Math.max(0, Math.min(m, 4) - 1), t2 = Math.max(0, Math.min(m, 10) - 4), t3 = Math.max(0, m - 10);
+      t = rent * (t1 + 1.25 * t2 + 1.5 * t3);
+      if (t1) rows.push(["חודשים 2 עד 4, פי 1", money(rent * t1)]);
+      if (t2) rows.push(["חודשים 5 עד 10, פי 1.25", money(rent * 1.25 * t2)]);
+      if (t3) rows.push(["מהחודש ה־11, פי 1.5", money(rent * 1.5 * t3)]);
+    } else {
+      if (dd <= 60) return box("בחוזה שנחתם לפני 7.7.2022, איחור של עד 60 ימים <b>לא מזכה בפיצוי</b>. מעבר לכך הפיצוי משולם מהיום הראשון.", rows, "");
+      var o1 = Math.min(m, 8), o2 = Math.max(0, m - 8);
+      t = rent * (1.5 * o1 + 1.25 * o2);
+      rows.push(["שמונת החודשים הראשונים, פי 1.5", money(rent * 1.5 * o1)]);
+      if (o2) rows.push(["מהחודש התשיעי, פי 1.25", money(rent * 1.25 * o2)]);
+    }
+    return box("פיצוי משוער על האיחור: <b>" + money(t) + "</b>", rows, "חלקי חודש מחושבים לפי ימים. הפיצוי לא חל כשהאיחור נגרם רק בגלל הקונה, או בנסיבות שהחוק מפרט שלא היו בשליטת הקבלן, והקבלן צריך להוכיח אותן. סעיף בחוזה שמקטין את הפיצוי אינו תקף.");
+  };
+
+  K.rechisha = function (f) {
+    var p = num(f, "price"), t = val(f, "kind");
+    if (!(p > 0) || !t) return ask;
+    /* Tax Authority implementation instruction 1/2026: brackets for 16.1.2025-15.1.2028; additional apartment (temporary provision, s. 9(c1f)) until 31.12.2026; new immigrant reg. 12a (residence) and reg. 12 (business) */
+    var S = {
+      single: [[1978745, 0], [2347040, .035], [6055070, .05], [20183565, .08], [Infinity, .1]],
+      extra: [[6055070, .08], [Infinity, .1]],
+      oleh: [[1978745, 0], [6055070, .005], [20183565, .08], [Infinity, .1]],
+      olehbiz: [[1988090, .005], [Infinity, .05]]
+    };
+    var N = {
+      single: "לפי המדרגות לדירה יחידה, בתוקף לרכישות מ־16.1.2025 ועד 15.1.2028 (המדרגות הוקפאו).",
+      extra: "לפי הוראת השעה לדירה נוספת, שנקבעה עד 31.12.2026 ונשארת בתוקף לרכישות עד 10.2.2027 בגלל פיזור הכנסת (סעיף 38 לחוק יסוד: הכנסת). לעסקה שתיחתם אחרי המועד הזה בודקים אם הוראת השעה הוארכה.",
+      oleh: "לפי תקנה 12א לתקנות מס רכישה, לעולה שרוכש דירת מגורים בתקופה שמתחילה שנה לפני העלייה ומסתיימת שבע שנים אחריה. ההקלה ניתנת פעם אחת, ומבקשים אותה בדיווח לרשות המסים.",
+      olehbiz: "לפי תקנה 12 לתקנות מס רכישה, לעולה שרוכש בית עסק בתקופה שמתחילה שנה לפני העלייה ומסתיימת שבע שנים אחריה. ההקלה ניתנת פעם אחת."
+    };
+    var B = S[t]; if (!B) return ask;
+    var low = 0, tax = 0, rows = [];
+    B.forEach(function (b) { if (p > low) { var part = Math.min(p, b[0]) - low; tax += part * b[1]; rows.push([fix(b[1] * 100, 1) + "% על " + money(part), money(part * b[1])]); } low = b[0]; });
+    if (t === "oleh") { var reg = 0, l2 = 0; S.single.forEach(function (b) { if (p > l2) reg += (Math.min(p, b[0]) - l2) * b[1]; l2 = b[0]; }); if (reg > tax) rows.push(["חיסכון לעומת דירה יחידה רגילה", money(reg - tax)]); }
+    return box("מס רכישה משוער: <b>" + money(tax) + "</b>", rows.concat([["שיעור אפקטיבי", fix(tax / p * 100, 2) + "%"]]), N[t] + " לנכים, לעיוורים ולנפגעי פעולות איבה יש הקלות נוספות שאינן מחושבות כאן. מי שקונה דירה ומוכר את דירתו הקודמת בתוך התקופה שבחוק משלם כמו על דירה יחידה.");
+  };
+
+  K.shevach = function (f) {
+    var q = ["res", "held", "other", "sold"].map(function (k) { return val(f, k); });
+    if (q.some(function (x) { return !x; })) return "ענו על ארבע השאלות, והתוצאה תופיע כאן.";
+    var why = [];
+    if (q[0] !== "yes") why.push("הפטור חל על דירת מגורים");
+    if (q[1] !== "yes") why.push("הדירה צריכה להיות בבעלותכם 18 חודשים לפחות מהיום שהייתה לדירת מגורים");
+    if (q[2] !== "no") why.push("לפי התשובות יש לכם דירה נוספת, ופטור לדירה יחידה דורש שזו הדירה היחידה, עם חריגים שהחוק מפרט");
+    if (q[3] !== "no") why.push("מכרתם דירה אחרת בפטור כזה ב־18 החודשים שלפני המכירה");
+    if (!why.length) return box("לפי התשובות, <b>נראה שאתם עומדים בתנאים הבסיסיים</b> של פטור ממס שבח לדירה יחידה.", [], "לדירה ששוויה עולה על התקרה שבחוק, הפטור חל רק עד התקרה. את הפטור מבקשים בדיווח לרשות המסים אחרי החתימה, ובודקים אותו לפני החתימה, כי הוא משפיע על המחיר שמשתלם לכם לקבל.");
+    return box("לפי התשובות, <b>הפטור לדירה יחידה כנראה לא חל</b>.", why.map(function (w) { return ["סיבה", w]; }), "ייתכנו פטורים או הקלות אחרים: חריגים לדירה נוספת, כמו חלק של עד שליש בדירה, דירה שהתקבלה בירושה או דירה חלופית, פטור על דירה שהתקבלה בירושה, וחישוב ליניארי מוטב. שיעור המס על השבח הריאלי הוא ככלל 25%.");
+  };
+
+  /* ---------- full capital gains tax (mas shevach) for an individual ----------
+     CPI: data/cpi.json (copied to dist/assets/cpi.json), monthly general CPI chained to one base, keys "YYYY-MM".
+     Known index on day d: published around the 15th of the following month, so the index of month m-1 from the 15th, else m-2.
+     Rates: real gain split by days: until 6.11.2001 marginal rate (default 47%), 7.11.2001-31.12.2011 20%, from 1.1.2012 25%.
+     Residential linear benefit (s. 48a(b2)): the part until 31.12.2013 exempt, the rest 25%.
+     Inflationary amount: 10% on the part accrued until 31.12.1993, exempt after. */
+  var CPI = null, CPIP = null;
+  function loadCPI(f) { if (CPIP) return; CPIP = fetch("assets/cpi.json").then(function (r) { return r.json(); }).then(function (j) { CPI = j; run(f); }).catch(function () { CPIP = null; }); }
+  function ym(y, m) { while (m < 1) { m += 12; y--; } while (m > 12) { m -= 12; y++; } return y + "-" + (m < 10 ? "0" : "") + m; }
+  function knownKey(d) { var y = d.getUTCFullYear(), m = d.getUTCMonth() + 1; return ym(y, m - (d.getUTCDate() >= 15 ? 1 : 2)); }
+  function cpiAt(d, flag) { var k = knownKey(d); if (CPI.s[k] != null) return CPI.s[k]; if (k > CPI.last) { flag.future = true; return CPI.s[CPI.last]; } return null; }
+  function U(y, m, d) { return new Date(Date.UTC(y, m - 1, d)); }
+  var D2001 = U(2001, 11, 7), D2012 = U(2012, 1, 1), D2014 = U(2014, 1, 1), D1994 = U(1994, 1, 1), MIN = U(1986, 1, 1);
+  function span(a, b, lo, hi) { var s = a > lo ? a : lo, e = b < hi ? b : hi; return e > s ? days(s, e) : 0; }
+
+  K.shevachcalc = function (f) {
+    var bd = date(f, "buy_date"), bp = num(f, "buy_price"), sd = date(f, "sale_date"), sp = num(f, "sale_price"), res = val(f, "res");
+    if (!bd || !sd || !(bp > 0) || !(sp > 0) || !res) return ask;
+    if (!CPI) { loadCPI(f); return "טוען את נתוני המדד..."; }
+    if (sd <= bd) return box("תאריך המכירה צריך להיות אחרי תאריך הרכישה.", [], "");
+    if (bd < MIN) return box("המחשבון מחשב רכישות מ־1.1.1986 ואילך.", [], "ברכישה ישנה יותר יש כללים מיוחדים, כמו המרת מטבע ושווי רכישה מיוחד, ולכן צריך חישוב פרטני.");
+    var mr = num(f, "marg"); if (!(mr >= 0 && mr <= 60)) mr = 47; mr /= 100;
+    var flag = {}, cs = cpiAt(sd, flag), c94 = CPI.s[knownKey(D1994)];
+    var items = [[bp, bd, "שווי הרכישה"]];
+    [["e1", bd, "הוצאות ברכישה"], ["e2", null, "השבחה ושיפוצים"], ["e3", sd, "הוצאות במכירה"]].forEach(function (e) {
+      var a = num(f, e[0] + "_amount"); if (a > 0) { var dd = date(f, e[0] + "_date") || e[1] || bd; if (dd < bd) dd = bd; if (dd > sd) dd = sd; items.push([a, dd, e[2]]); }
+    });
+    var cost = 0, icost = 0, pre = 0, rows = [];
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i], ci = cpiAt(it[1], flag); if (ci == null || cs == null) return box("חסרים נתוני מדד לתאריך " + fmtD(it[1]).split(" ")[0] + ".", [], "");
+      var fct = Math.max(1, cs / ci); cost += it[0]; icost += it[0] * fct;
+      if (it[1] < D1994 && c94) pre += it[0] * Math.max(0, c94 / ci - 1);
+    }
+    var gain = sp - cost;
+    if (gain <= 0) return box("לפי הנתונים <b>אין שבח</b>: שווי המכירה אינו עולה על העלויות.", [["שווי מכירה", money(sp)], ["סך העלויות", money(cost)]], "הפסד במכירת מקרקעין ניתן לעתים לקיזוז מול שבח אחר. בודקים לפני הדיווח.");
+    var infl = Math.min(icost - cost, gain), real = gain - infl; pre = Math.min(pre, infl);
+    var T = days(bd, sd), tax = 0, part, linear = res === "yes" && sd > D2014;
+    rows.push(["שווי מכירה", money(sp)], ["סך העלויות (רכישה והוצאות)", money(cost)], ["שבח נומינלי", money(gain)], ["סכום אינפלציוני (ההצמדה למדד)", money(infl)], ["שבח ריאלי", money(real)]);
+    if (linear) {
+      var ex = span(bd, sd, bd, D2014);
+      if (ex) { part = real * ex / T; rows.push(["פטור ליניארי מוטב: עד 31.12.2013 (" + ex + " ימים)", money(part) + " פטור"]); }
+      part = real * (T - ex) / T; tax += part * .25; rows.push(["מ־1.1.2014: 25% על " + money(part), money(part * .25)]);
+    } else {
+      var a = span(bd, sd, bd, D2001), b = span(bd, sd, D2001, D2012), c = span(bd, sd, D2012, sd);
+      if (a) { part = real * a / T; tax += part * mr; rows.push(["עד 6.11.2001: " + fix(mr * 100, 1) + "% על " + money(part), money(part * mr)]); }
+      if (b) { part = real * b / T; tax += part * .2; rows.push(["7.11.2001 עד 31.12.2011: 20% על " + money(part), money(part * .2)]); }
+      if (c) { part = real * c / T; tax += part * .25; rows.push(["מ־1.1.2012: 25% על " + money(part), money(part * .25)]); }
+    }
+    if (pre > 0) { tax += pre * .1; rows.push(["10% על הסכום האינפלציוני שעד 31.12.1993 (" + money(pre) + ")", money(pre * .1)]); }
+    rows.push(["שיעור המס מתוך השבח הנומינלי", fix(tax / gain * 100, 2) + "%"]);
+    var note = "ההצמדה לפי המדד הידוע ביום הרכישה, ביום כל הוצאה וביום המכירה (מדד שמתפרסם ב־15 בחודש). החלוקה הליניארית נעשית לפי ימים מיום הרכישה, גם לגבי ההשבחות. לא חושבו פחת, מס יסף, הקלות לבני 60 ומעלה, השפעה של זכויות בנייה ופטורים כמו דירה יחידה. 20% ו־25% הם שיעורים מרביים.";
+    if (flag.future) note = "המדד ליום המכירה עוד לא פורסם, ולכן נעשה שימוש במדד האחרון שפורסם (" + CPI.last.split("-").reverse().join("/") + "). " + note;
+    if (res === "yes" && !linear) note = "חישוב ליניארי מוטב רלוונטי רק למכירה מ־1.1.2014. " + note;
+    return box("מס שבח משוער: <b>" + money(tax) + "</b>", rows, note);
+  };
+
+  K.hashbacha = function (f) {
+    var a = num(f, "before"), b = num(f, "after");
+    if (!(a >= 0) || !(b > 0)) return ask;
+    if (b <= a) return box("לפי הנתונים <b>אין השבחה</b>: השווי לא עלה.", [], "");
+    return box("היטל השבחה משוער: <b>" + money((b - a) / 2) + "</b>", [["עליית השווי", money(b - a)], ["שיעור ההיטל", "50%"]], "בפועל השווי נקבע בשומה של הוועדה המקומית, ויש פטורים שהחוק מפרט. על השומה אפשר להגיש ערר או לבקש שמאי מכריע בתוך 45 ימים מקבלתה.");
+  };
+
+  K.izun = function (f) {
+    var aa = num(f, "a_assets"), ad = num(f, "a_debts"), ba = num(f, "b_assets"), bd = num(f, "b_debts");
+    if (!(aa >= 0) || !(ba >= 0)) return ask;
+    ad = ad > 0 ? ad : 0; bd = bd > 0 ? bd : 0;
+    var na = aa - ad, nb = ba - bd, half = (na + nb) / 2, pay = Math.abs(na - nb) / 2;
+    var rows = [["שווי נקי, בן או בת הזוג הראשון", money(na)], ["שווי נקי, בן או בת הזוג השני", money(nb)], ["סך הכול לאיזון", money(na + nb)], ["מחצית לכל אחד", money(half)]];
+    var note = "החישוב לפי סעיפים 5 ו־6 לחוק יחסי ממון, בחלוקה שווה. בית המשפט רשאי בנסיבות מיוחדות לקבוע אחרת (סעיף 8).";
+    if (na < 0 || nb < 0) note += " כשהחובות גבוהים מהנכסים, בית המשפט בוחן את החובות לגופם, והתוצאה עשויה להיות שונה.";
+    if (pay < 1) return box("לפי הנתונים <b>אין תשלום איזון</b>: השווי הנקי של שניכם שווה.", rows, note);
+    return box("תשלום איזון משוער: <b>" + money(pay) + "</b>, מבן או בת הזוג " + (na > nb ? "הראשון" : "השני") + " לבן או בת הזוג " + (na > nb ? "השני" : "הראשון"), rows, note);
+  };
+
+  K.yishuv = function (f) {
+    var d = date(f, "start"), e = val(f, "ext");
+    if (!d || !e) return ask;
+    var x = e === "yes" ? 15 : 0, stay = addDays(d, 60 + x), excl = addDays(stay, 15), left = days(today(), stay);
+    var rows = [["פגישות המהו״ת ביחידת הסיוע עד", fmtD(addDays(d, 45 + x))], ["סוף תקופת עיכוב ההליכים", fmtD(stay)], ["רק המבקש רשאי להגיש תביעה עד", fmtD(excl)]];
+    rows.push(["מצב", left > 0 ? "נשארו " + left + " ימים לעיכוב ההליכים" : left === 0 ? "עיכוב ההליכים מסתיים היום" : "עיכוב ההליכים הסתיים לפני " + (-left) + " ימים"]);
+    return box("עיכוב ההליכים מסתיים ב־<b>" + fmtD(stay) + "</b>", rows, "לפי החוק להסדר התדיינויות בסכסוכי משפחה. המועדים משתנים כשצד הודיע על המשך בהליך חלופי, כמו גישור, או כשבית המשפט האריך או קיצר את התקופה.");
+  };
+
+  /* Intestate succession (חוק הירושה, התשכ״ה־1965, sections 10-14, 17 and 55). Verified 11.11.2026 against the Hebrew text
+     (s.11(א) with the dwelling proviso, s.14(א) with its exception for a spouse with parents) and the Bank of Israel guide for heirs. */
+  K.yerusha = function (f) {
+    var sp = val(f, "spouse");
+    if (!sp) return ask;
+    function cnt(n) { var v = num(f, n); return v > 0 ? Math.min(Math.floor(v), 30) : 0; }
+    function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+    var W = { "1/2": "מחצית", "1/3": "שליש", "2/3": "שני שלישים", "1/4": "רבע", "1/6": "שישית" };
+    function fr(a, b) { var g = gcd(a, b); a /= g; b /= g; if (a === b) return "כל העיזבון"; var k = a + "/" + b; return (W[k] || k) + " (" + fix(100 * a / b, 1) + "%)"; }
+    var k = cnt("kids"), kd = cnt("kidsdead"), d = k + kd, par = val(f, "parents"), s = cnt("sibs"), apt = val(f, "apt") === "yes" && sp === "married";
+    var hs = sp !== "none", rows = [], notes = [], SP = "בן או בת הזוג", mov = ", ובנוסף מטלטלי משק הבית ומכונית הנוסעים";
+    var sibs = s === 1 ? "האח או האחות" : "כל אחד מ־" + s + " האחים והאחיות";
+    if (sp === "known") notes.push("ידוע או ידועה בציבור: לפי סעיף 55 לחוק, כשאף אחד מבני הזוג לא היה נשוי לאדם אחר בשעת המוות, בן הזוג שנשאר בחיים מקבל את מה שהיה מקבל אילו היו נשואים, אם אין בצוואה הוראה אחרת. כלל הדירה שבסעיף 11 מדבר על בני זוג נשואים.");
+    if (d > 0) {
+      var n = hs ? 2 * d : d;
+      if (hs) rows.push([SP, fr(1, 2) + mov]);
+      if (k) rows.push([k === 1 ? "הילד או הילדה" : "כל אחד מ־" + k + " הילדים", fr(1, n)]);
+      if (kd) rows.push([kd === 1 ? "ילדיו של הילד שנפטר, יחד" : "ילדיו של כל ילד שנפטר, יחד", fr(1, n)]);
+      if (kd) notes.push("ילד שנפטר לפני המוריש והשאיר ילדים: ילדיו באים במקומו ומתחלקים בחלקו בשווה (סעיף 14).");
+    } else if (!par) {
+      return box("כשאין ילדים או נכדים, החלוקה תלויה בהורים. סמנו אם ההורים בחיים.", [], "");
+    } else if (par !== "none") {
+      if (hs) {
+        rows.push([SP, fr(1, 2) + mov]);
+        if (par === "both") { rows.push(["האב", fr(1, 4)]); rows.push(["האם", fr(1, 4)]); }
+        else { rows.push(["ההורה שבחיים", fr(1, 2)]); notes.push("כשיש בן או בת זוג והורה, האחים לא באים במקום ההורה שנפטר (סעיף 14(א) לחוק), ולכן ההורה שבחיים מקבל את כל המחצית."); }
+      } else if (par === "both") { rows.push(["האב", fr(1, 2)]); rows.push(["האם", fr(1, 2)]); }
+      else if (s) {
+        rows.push(["ההורה שבחיים", fr(1, 2)]); rows.push([sibs, fr(1, 2 * s)]);
+        notes.push("המחצית של ההורה שנפטר עוברת לצאצאיו (סעיף 14), כלומר לאחים ולאחיות של המנוח מאותו הורה. אח או אחות מצד ההורה שבחיים בלבד אינם מקבלים ממנה.");
+      } else {
+        return box("ההורה שבחיים מקבל <b>מחצית מהעיזבון</b>.", [["ההורה שבחיים", fr(1, 2)]], "המחצית של ההורה שנפטר עוברת לצאצאיו. כשלא ידוע על צאצאים כאלה, צריך לבדוק את המקרה לגופו.");
+      }
+    } else if (s) {
+      if (hs && apt) { rows.push([SP, "כל חלקו של המנוח בדירה, ועוד " + fr(2, 3) + " משאר העיזבון" + mov]); rows.push([sibs, fr(1, 3 * s) + " משאר העיזבון, בלי הדירה"]); }
+      else if (hs) { rows.push([SP, fr(2, 3) + mov]); rows.push([sibs, fr(1, 3 * s)]); }
+      else rows.push([sibs, fr(1, s)]);
+      if (hs && apt) notes.push("כלל הדירה (סעיף 11(א)(2)): בני זוג שהיו נשואים שלוש שנים לפחות וגרו יחד בדירה הכלולה בעיזבון, כולה או חלקה.");
+      notes.push("אח או אחות שנפטרו לפני המנוח והשאירו ילדים: ילדיהם מתחלקים בחלקם. אחים מצד הורה אחד בלבד מקבלים רק מהחלק של אותו הורה, ולכן החלוקה עשויה להיות שונה.");
+    } else if (hs) {
+      rows.push(["אם סב או סבתא בחיים", SP + ": " + fr(2, 3) + (apt ? " משאר העיזבון ועוד כל חלקו של המנוח בדירה" : "") + mov + ". השליש הנותר לסבים ולסבתות שבחיים"]);
+      rows.push(["אם אין סבים וסבתות בחיים", SP + ": כל העיזבון"]);
+      notes.push("כשיש בן או בת זוג, דודים ובני דודים אינם יורשים במקום סב או סבתא שנפטרו (סעיפים 11 ו־14(א) לחוק).");
+    } else {
+      return box("העיזבון עובר <b>לסבים ולסבתות</b> משני הצדדים או לצאצאיהם, כלומר לדודים ולבני הדודים.", [], "באין קרובים כאלה, העיזבון עובר למדינה (סעיף 17 לחוק). מקרה כזה כדאי לבדוק לפני הגשת הבקשה לצו ירושה.");
+    }
+    notes.push("כך מתחלק העיזבון כשאין צוואה. כשיש צוואה תקפה, החלוקה נעשית לפיה. כדי לממש את הירושה מגישים בקשה לצו ירושה או לצו קיום צוואה.");
+    return box("<b>בלי צוואה, העיזבון מתחלק כך:</b>", rows, notes.join(" "));
+  };
+
+  /* Hearing invitation check (growth head, 29.11.2026). Every line is a rule already verified on shimua-lifnei-piturim
+     (case law of the labour courts, s.4א Sick Pay Law, s.41א Discharged Soldiers Law, Women's Employment Law). */
+  K.shimua = function (f) {
+    var st = val(f, "stage");
+    ["got", "hear", "reasons", "docs", "rep", "signs"].forEach(function (n) { var e = $(f, n), c = e && e.closest(".cf"); if (c) c.hidden = st === "none"; });
+    if (!st) return ask;
+    function dt(id) { var v = val(f, id); if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(v)) return null; var p = v.split(/[-T:]/); return new Date(+p[0], +p[1] - 1, +p[2], +p[3], +p[4]); }
+    function hrs(h) { return h < 48 ? Math.round(h) + " שעות" : Math.floor(h / 24) + " ימים" + (Math.round(h % 24) ? " ו־" + Math.round(h % 24) + " שעות" : ""); }
+    var flags = [], rows = [], todo = [], s = val(f, "status");
+    if (st === "none") {
+      flags.push(["פיטורים בלי שימוע", "לפי פסיקת בתי הדין לעבודה כל מעסיק, גם פרטי, חייב לזמן את העובד לשימוע לפני פיטורים. עובד שפוטר בלי שימוע יכול לתבוע בבית הדין לעבודה ביטול הפיטורים או פיצוי, ובמגזר הפרטי בית הדין נוטה לפסוק פיצוי, לפי נסיבות המקרה."]);
+    } else {
+      var g = dt("got"), h = dt("hear");
+      if (g && h) {
+        var d = (h - g) / 36e5;
+        if (d < 0) flags.push(["מועד השימוע קודם למועד שבו הזימון הגיע", "זימון ומכתב שנושאים תאריכים מוקדמים מהמועד שבו נמסרו נבדקים לפי המועד שבו הגיעו לעובד בפועל. שומרים צילום של ההודעה עם מועד הקבלה."]);
+        else {
+          rows.push(["הזמן בין קבלת הזימון לשימוע", hrs(d)]);
+          if (d < 24) flags.push(["פחות מיממה להתכונן", "אין בחוק מספר ימים קבוע, אבל הזמן צריך לאפשר הכנה אמיתית, ובית דין אזורי לעבודה הטיל ספק בכך שפחות מ־24 שעות מספיקות."]);
+          else rows.push(["מה נבדק", "אין מספר ימים קבוע; השאלה היא אם הזמן אפשר לעיין בחומר ולהכין תשובה"]);
+        }
+        if (st === "inv") { var left = (h - new Date()) / 36e5; rows.push(["עד השימוע", left > 0 ? hrs(left) : "המועד שנקבע כבר עבר"]); }
+      }
+      var r = val(f, "reasons");
+      if (r === "general" || r === "no") flags.push([r === "no" ? "לא פורטו טענות" : "רק טענה כללית", "בזימון מפרטים את כל הסיבות לשקילת הפיטורים, עם אירועים ומועדים. טענה כללית כמו ״חוסר התאמה״ אינה מספיקה, ובסע״ש 25315-10-22 קבע בית הדין האזורי לעבודה בתל אביב שהצגת המסד העובדתי היא ״תנאי הכרחי״ לזכות הטיעון."]);
+      if (val(f, "docs") === "no") flags.push(["לא הוצע לעיין במסמכים", "העובד זכאי לעיין במידע ובמסמכים שהמעסיק נשען עליהם, כדי שיוכל להשיב עליהם."]);
+      var rp = val(f, "rep");
+      if (rp === "refused") flags.push(["סירוב לייצוג", "לעובד יש זכות להיות מיוצג בשימוע בידי עורך דין, או בידי נציג ועד העובדים כשיש ועד. סירוב של המעסיק נרשם בפרוטוקול, משום שהוא כשלעצמו פגם בשימוע."]);
+      if (rp === "silent" && st === "inv") todo.push("מבקשים מראש ובכתב להגיע לשימוע עם עורך דין.");
+      if (val(f, "signs") === "yes") flags.push(["סימנים להחלטה מוכנה מראש", "המעסיק צריך להגיע לשימוע בלי החלטה מוכנה ולשקול באמת את מה שנאמר. מינוי מחליף או הוצאת העובד מקבוצת הוואטסאפ של הצוות עלולים להעיד שההחלטה כבר התקבלה, ושימוע אחרי מכתב הפיטורים מתקבל רק כשנערך בתום לב ובנכונות אמיתית לשנות את ההחלטה. מתעדים את הסימנים במועדם, בצילומי מסך ובתאריכים."]);
+    }
+    if (s === "sick") flags.push(["מחלה", "לפי סעיף 4א לחוק דמי מחלה, התשל״ו־1976, אסור לפטר עובד שנעדר בגלל מחלתו בימים שבהם הוא זכאי לדמי מחלה, למעט חריגים שבחוק (הודעת פיטורים שנמסרה לפני ההיעדרות, סגירה סופית של מקום העבודה או פשיטת רגל של המעסיק). לפי פסק דין של בית הדין האזורי לעבודה בנצרת מותר לשלוח זימון בזמן המחלה, אבל השימוע עצמו לא ייערך בתקופת המחלה."]);
+    if (s === "miluim") flags.push(["מילואים", "לפי סעיף 41א לחוק חיילים משוחררים (החזרה לעבודה), התש״ט־1949, אסור לפטר עובד בזמן שירות המילואים, ובשירות של יותר משני ימים רצופים גם ב־30 הימים שאחריו, בלי היתר של ועדת התעסוקה. גם שימוע שנערך כראוי אינו מתיר לפטר בתקופה המוגנת בלי היתר."]);
+    if (s === "preg") flags.push(["הריון", "עובדת בהריון שעובדת אצל אותו מעסיק שישה חודשים לפחות לא תפוטר בלי היתר מהממונה לפי חוק עבודת נשים, התשי״ד־1954, גם אחרי שימוע."]);
+    if (s === "other") flags.push(["חופשת לידה או טיפולי פוריות", "חוק עבודת נשים, התשי״ד־1954, מגן גם על עובדות ועובדים בחופשת לידה ובטיפולי פוריות. התנאים להגנה ולצורך בהיתר נבדקים לפי המקרה."]);
+    if (st === "inv") {
+      todo.push("פונים לעורך דין כבר עם קבלת הזימון: מה שנאמר ונכתב בשימוע משמש אחר כך את שני הצדדים, גם בבית הדין.");
+      if (flags.length) todo.push("מבקשים בכתב לדחות את השימוע ולקבל את הפרטים והמסמכים החסרים.");
+      todo.push("מכינים תשובה כתובה לכל טענה, עם מסמכים והודעות, ומוסרים אותה בשימוע כדי שתישאר מתועדת.");
+    } else if (st === "held") {
+      todo.push("קוראים את הפרוטוקול לפני החתימה, מבקשים לתקן את מה שלא נרשם נכון ושומרים עותק. אחרי השימוע המעסיק צריך למסור תשובה ברורה על ההחלטה.");
+      if (flags.length) todo.push("התביעה על הפגם בשימוע עומדת לצד הזכויות שבסיום העבודה: פיצויי פיטורים, הודעה מוקדמת, פדיון חופשה ושכר שלא שולם.");
+    } else {
+      todo.push("התביעה על הפגם בשימוע עומדת לצד הזכויות שבסיום העבודה: פיצויי פיטורים, הודעה מוקדמת, פדיון חופשה ושכר שלא שולם.");
+      todo.push("מי שמבקש לחזור לעבודה מגיש בקשה לסעד זמני מוקדם ככל האפשר אחרי הפיטורים, כי שיהוי עלול להביא לדחייתה.");
+    }
+    var main = flags.length ? "עלו <b>" + (flags.length === 1 ? "נקודה אחת" : flags.length + " נקודות") + "</b> שכדאי לבדוק עם עורך דין" : "<b>לא עלה פגם בולט</b> בתשובות שסימנתם";
+    return box(main, rows) + (flags.length ? '<ol class="calc-flags">' + flags.map(function (x) { return "<li><b>" + x[0] + ":</b> " + x[1] + "</li>"; }).join("") + "</ol>" : "") +
+      '<p class="calc-note"><b>מה עושים עכשיו:</b> ' + todo.join(" ") + "</p>";
+  };
+
+
+  /* Red-flag scanner and letter drafts (3.12.2026, lead chat sync): everything is computed in the browser, nothing is sent anywhere. */
+  function checked(f, id) { return Array.prototype.slice.call(f.querySelectorAll("[name=" + id + "]:checked")); }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  K.redflags = function (f) {
+    var route = val(f, "route");
+    f.querySelectorAll(".cf-g").forEach(function (g) { g.hidden = g.dataset.route !== route; });
+    if (!route) return ask;
+    var on = checked(f, "fl_" + route), score = 0, hi = 0;
+    on.forEach(function (c) { var w = +c.dataset.w; score += w; if (w >= 2) hi++; });
+    if (!on.length) return box("<b>לא סומן דגל אדום</b>. סמנו את הסעיפים שמופיעים בחוזה או שחסרים בו.", [], "היעדר דגל אינו אישור לחוזה. חוזה נבדק במלואו, ובמיוחד סעיפי התשלום, הסיום והאחריות.");
+    var lvl = (hi >= 2 || score >= 5) ? "גבוהה" : score >= 3 ? "בינונית" : "נמוכה";
+    var names = on.map(function (c) { return c.dataset.s; });
+    var rows = on.map(function (c) { return [c.dataset.s, c.dataset.e]; });
+    return box("רמת סיכון <b>" + lvl + "</b>: סומנו " + on.length + " דגלים: " + names.join(", "), rows,
+      lvl === "גבוהה" ? "לפני חתימה כדאי להעביר את החוזה לבדיקת עורך דין ולא לחתום עד שהסעיפים האלה מתוקנים בכתב." : "מומלץ לבקש תיקון בכתב של הסעיפים שסומנו לפני החתימה.");
+  };
+  function letterHead(f, to) { return "תאריך: " + fmtD(today()) + "\nלכבוד: " + to + "\n\nהנדון: "; }
+  function letterOut(main, text, note) { return '<p class="calc-main">' + main + '</p><pre class="calc-letter" dir="rtl">' + esc(text) + '</pre><p class="calc-note">' + note + "</p>"; }
+  var LN = "זו טיוטה ראשונית שנוצרה מהפרטים שהזנתם. היא לא נשלחה, ואינה ייעוץ משפטי. לפני משלוח כדאי לבדוק אותה מול החוזה והמסמכים. לשליחה על נייר משרד עם התאמה לנסיבות, שלחו את הפרטים בוואטסאפ.";
+  function fmtL(d) { return d.getUTCDate() + "." + (d.getUTCMonth() + 1) + "." + d.getUTCFullYear() + ", יום " + WD[d.getUTCDay()]; }
+  K.lbniya = function (f) {
+    var to = val(f, "who"), addr = val(f, "addr"), what = val(f, "what").trim(), d = num(f, "cure");
+    if (!to || !addr || !(d > 0)) return ask;
+    var agreed = date(f, "agreed"), actual = date(f, "actual"), late = "";
+    if (agreed && actual && actual > agreed) late = "הדירה נמסרה ביום " + fmtL(actual) + ", לאחר המועד שנקבע בהסכם, " + fmtL(agreed) + ", כלומר באיחור של " + days(agreed, actual) + " ימים.";
+    else if (agreed && !actual && today() > agreed) late = "הדירה טרם נמסרה, והמועד שנקבע בהסכם למסירתה, " + fmtL(agreed) + ", עבר לפני " + days(agreed, today()) + " ימים.";
+    if (!what && !late) return ask;
+    var n = 1, t = letterHead(f, to) + (what ? "דרישה לתיקון ליקויים בדירה" + (late ? " ולפיצוי בגין איחור" : "") : "דרישה לפיצוי בגין איחור במסירת דירה") + " ב" + addr + "\n\n";
+    t += (n++) + ". אני רוכש/ת הדירה שבנדון מכוח הסכם המכר שנחתם ביני לבינכם.\n";
+    if (what) t += (n++) + ". בדירה קיימים הליקויים והפגמים האלה: " + what.replace(/[.\s]+$/, "") + ".\n";
+    if (late) t += (n++) + ". " + late + "\n";
+    t += (n++) + ". לפי חוק המכר (דירות), התשל\"ג-1973, אתם אחראים " + (what ? "לתיקון ליקויי בנייה ולהתאמת הדירה לנדרש בחוזה ובדין" : "לעמוד במועד המסירה שנקבע") + (what && late ? ", ולפיצוי בגין איחור במסירה" : "") + ".\n";
+    t += (n++) + ". אני דורש/ת " + (what ? "שתתקנו את הליקויים במלואם ובאיכות ראויה, ושתודיעו לי בכתב על מועד התיקון" : "שתשלמו לי את הפיצוי המגיע על פי חוק ועל פי ההסכם") + (what && late ? ", ושתשלמו את הפיצוי המגיע לי בגין האיחור" : "") + ", תוך " + d + " ימים ממועד קבלת מכתב זה.\n";
+    t += (n++) + ". אני שומר/ת לעצמי את כל זכויותיי על פי הסכם המכר ועל פי דין, ובכלל זה הזכות " + (what ? "לתקן את הליקויים על ידי אחר על חשבונכם, " : "") + "לדרוש פיצוי, ולפנות לערכאות ללא התראה נוספת.\n";
+    t += (n++) + ". מכתב זה נשלח בדואר רשום ובדואר אלקטרוני [למחוק אם נשלח בדרך אחרת]. אני מבקש/ת לשמור את כל המסמכים הנוגעים לדירה.\n\nבכבוד רב,\n[שם ותעודת זהות]\n[טלפון]";
+    return letterOut("טיוטת מכתב התראה לקבלן ל־" + d + " ימים", t, LN);
+  };
+  K.lschirut = function (f) {
+    var role = val(f, "role"), to = val(f, "who"), addr = val(f, "addr"), what = val(f, "what"), d = num(f, "cure");
+    if (!role || !to || !addr || !what || !(d > 0)) return ask;
+    var landlord = role === "landlord", amt = num(f, "amount");
+    var t = letterHead(f, to) + "הפרת הסכם השכירות של הנכס ב" + addr + "\n\n" +
+      "1. אני " + (landlord ? "המשכיר/ה" : "השוכר/ת") + " של הנכס שבנדון מכוח הסכם שכירות שנחתם ביננו.\n" +
+      "2. הופרו הוראות ההסכם באופן זה: " + what + "." + (amt > 0 ? "\nהסכום שלא שולם עומד על " + money(amt) + "." : "") + "\n" +
+      "3. אני דורש/ת שתפעלו לתיקון ההפרה במלואה תוך " + d + " ימים ממועד קבלת מכתב זה.\n" +
+      "4. אם לא תוקנה ההפרה במועד, אשקול את כל הסעדים העומדים לי לפי ההסכם ולפי חוק השכירות והשאילה, התשל\"א-1971, ובכלל זה ביטול ההסכם, פינוי הנכס ותביעה כספית, ללא התראה נוספת.\n" +
+      "5. אני שומר/ת לעצמי את כל זכויותיי על פי ההסכם ועל פי דין.\n\nבכבוד רב,\n[שם ותעודת זהות]\n[טלפון]";
+    return letterOut("טיוטת מכתב התראה בשכירות ל־" + d + " ימים", t, LN);
+  };
+  K.lsachar = function (f) {
+    var to = val(f, "who"), me = val(f, "me"), s = date(f, "start"), e = date(f, "end"), what = val(f, "what"), d = num(f, "cure");
+    if (!to || !me || !what || !(d > 0)) return ask;
+    var t = letterHead(f, to) + "דרישה לתלושי שכר ולגמר חשבון - " + me + "\n\n" +
+      "1. עבדתי אצלכם" + (s ? " מיום " + fmtL(s) : "") + (e ? " ועד יום " + fmtL(e) : "") + ".\n" +
+      "2. אני פונה אליכם בדרישה זו: " + what + ".\n" +
+      "3. לפי חוק הגנת השכר, התשי\"ח-1958, על המעסיק למסור לעובד תלוש שכר, ולפי חוק פיצויי פיטורים, התשכ\"ג-1963, ובהתאם לדין, בסיום העבודה עליכם לשלם את כל הזכויות המגיעות לי.\n" +
+      "4. אני דורש/ת שתמסרו לי את המסמכים ותשלמו את המגיע לי תוך " + d + " ימים ממועד קבלת מכתב זה.\n" +
+      "5. אם לא תיענה הדרישה במועד, אפנה לבית הדין לעבודה בתביעה, לרבות בגין הלנת שכר והלנת פיצויי פיטורים, ללא התראה נוספת. אני שומר/ת לעצמי את כל זכויותיי.\n\nבכבוד רב,\n" + me + "\n[טלפון]";
+    return letterOut("טיוטת מכתב דרישה למעסיק ל־" + d + " ימים", t, LN);
+  };
+
+  /* 17.12.2026: three-click wizard ("איזה עורך דין אני צריך"). The routing table is data/tools.json (triage); every page line is a sentence of that page's own short answer (data/brief.json). Family law goes to the family page and Kimberly's number. */
+  K.triage = function (f) {
+    var T = JSON.parse(f.dataset.triage), fl = val(f, "field"), st = val(f, "status"), u = val(f, "urg"), fam = fl === "mishpacha";
+    if (!fl || !u || (!fam && !st)) return ask;
+    var c = T.map[fl][fam ? "*" : st];
+    try { var q = "e=triage&p=" + encodeURIComponent(location.pathname.replace(/\.html$/, "")) + "&f=" + fl + "&s=" + (fam ? "-" : st) + "&u=" + u + "&to=" + c[0];
+      if (localStorage.getItem("kb_owner") !== "1" && f.dataset.sent !== q) { f.dataset.sent = q; (new Image()).src = "/t.gif?" + q; } } catch (e) {}
+    var rows = [["תחום", T.f[fl]]].concat(fam ? [] : [["מצב", T.s[st]]], [["דחיפות", T.u[u]]]);
+    var main = "העמוד המתאים: <a href=\"" + c[0] + ".html\"><b>" + c[1] + "</b></a>";
+    var note = "הצעד הראשון, מתוך העמוד: " + c[2] + (u === "today" ? " הדחיפות גבוהה, ולכן עדיף להתקשר עכשיו." : "") + (fam ? " הפנייה היא למחלקת דיני המשפחה, בניהול עו״ד קימברלי בל." : "");
+    return box(main, rows, note) + (fam ? '<span data-kim hidden></span>' : "");
+  };
+
+  /* The WhatsApp button under every calculator carries the result (29.11.2026, CLAUDE.md: "each ends with a WhatsApp button
+     carrying the result"), so the message reaches the office with the visitor's own figures. */
+  function waResult(f, out) {
+    var a = f.querySelector('.calc-cta a[href*="wa.me/"]'); if (!a) return;
+    if (!a.dataset.base) a.dataset.base = a.getAttribute("href");
+    var m = out.querySelector(".calc-main");
+    var x = ((m && (m.innerText || m.textContent)) || "").replace(/\s+/g, " ").trim();
+    if (!x || x === ask) { a.setAttribute("href", a.dataset.base); return; }
+    /* 15.12.2026 (strategy move 27): the message carries what was entered and the figures, not only the headline line: the chosen option of the deadline calculator and the result rows */
+    var sel = f.dataset.kind === "moadim" && f.querySelector("[name=type] option:checked");
+    if (sel && sel.value) x = (sel.textContent || "").replace(/\s+/g, " ").trim().slice(0, 90) + ": " + x;
+    var rw = [].slice.call(out.querySelectorAll(".calc-rows li")).slice(0, 6).map(function (li) { var sp = li.querySelector("span"), b = li.querySelector("b"); return sp && b ? (sp.textContent || "").trim() + " " + (b.textContent || "").trim() : ""; }).filter(Boolean);
+    if (rw.length) x += " (" + rw.join("; ") + ")";
+    if (x.length > (f.dataset.wa ? 500 : 360)) x = x.slice(0, f.dataset.wa ? 500 : 360).replace(/\s\S*$/, "") + "...";
+    var h1 = document.querySelector("h1"), name = (f.dataset.name || (h1 && h1.textContent) || document.title).replace(/\s+/g, " ").trim().slice(0, 90);
+    var msg = f.dataset.wa ? f.dataset.wa.replace("{x}", x) + "\n[מקור: " + f.dataset.src + "]" : "היי עו״ד קובי בל, בדקתי במחשבון " + name + " באתר וקיבלתי " + x + ", אשמח לבדיקת היתכנות\n(מקור: מחשבון " + name.replace(/^מחשבון\s*/, "") + ")";
+    a.setAttribute("href", a.dataset.base.split("?")[0] + "?text=" + encodeURIComponent(msg));
+  }
+  /* wizard, family result: WhatsApp and call buttons go to Kimberly's mobile (CLAUDE.md, 4.12.2026) */
+  function kimNumber(f, out) {
+    var fam = !!out.querySelector("[data-kim]");
+    f.querySelectorAll('.calc-cta a[href*="wa.me/"],.calc-cta a[href^="tel:"]').forEach(function (a) {
+      var h = a.getAttribute("href"); a.setAttribute("href", fam ? h.replace("972545427765", "972525743310") : h.replace("972525743310", "972545427765"));
+    });
+  }
+  function run(f) { var out = f.querySelector(".calc-out"); try { out.innerHTML = K[f.dataset.kind](f); } catch (e) { out.innerHTML = ask; } try { waResult(f, out); if (f.dataset.kind === "triage") kimNumber(f, out); } catch (e2) {} }
+  /* Deadline calculator (11.12.2026, growth head): #m=<option key>, or the page the visitor came from, selects the matching deadline, so a reader of the demolition-order, fine or objection page lands with the choice already made. */
+  var MREF = { "tzav-harisa": "tzav-harisa-minhali", "sheela-kibalti-knas-minhali-bniya": "knas-bniya-bitul", "sheela-hitnagdut-leheter-bniya-yerushalayim": "hitnagdut-heter-bniya", "arar-vaada-mekomit": "arar-vaada-mekomit", "sheela-kibalti-tzav-harisa": "tzav-harisa-minhali", "sheela-heter-bniya-lashachen-arar": "arar-vaada-mekomit", "hitnagdut-shchenim-leheter-bniya": "hitnagdut-heter-bniya" };
+  function preMoadim(f) {
+    var s = f.dataset.kind === "moadim" && f.querySelector("[name=type]"); if (!s || s.value) return;
+    var k = (location.hash.match(/[#&]m=([\w-]+)/) || [])[1];
+    if (!k) { try { k = MREF[document.referrer.split(/[?#]/)[0].split("/").pop().replace(/\.html$/, "")]; } catch (e) {} }
+    if (k && s.querySelector('option[value="' + k + '"]')) s.value = k;
+  }
+  document.querySelectorAll("form.calc").forEach(function (f) {
+    preMoadim(f);
+    f.addEventListener("input", function () { run(f); });
+    f.addEventListener("change", function () { run(f); });
+    f.addEventListener("submit", function (e) { e.preventDefault(); run(f); });
+    run(f);
+  });
+
+  /* Print or save the result as PDF (3.12.2026): the form is shown alone, with the firm details and the legal reservation. */
+  document.querySelectorAll("form.calc").forEach(function (f) {
+    var h = document.createElement("div"); h.className = "print-head";
+    h.innerHTML = "<b>קובי בל חברת עורכי דין</b> · נייד 054-5427765 · משרד 08-955-0353 · kobibell.com<br>החישוב כללי ומשוער ואינו ייעוץ משפטי. כל מקרה נבדק לגופו.";
+    f.insertBefore(h, f.firstChild);
+    var c = f.querySelector(".calc-cta"); if (!c) return;
+    var b = document.createElement("button"); b.type = "button"; b.className = "btn btn-line-d calc-print"; b.textContent = "שמור או הדפס";
+    b.addEventListener("click", function () { f.classList.add("printing"); window.print(); });
+    c.appendChild(b);
+  });
+  window.addEventListener("afterprint", function () { document.querySelectorAll("form.calc.printing").forEach(function (f) { f.classList.remove("printing"); }); });
+})();
+</script></body></html>
