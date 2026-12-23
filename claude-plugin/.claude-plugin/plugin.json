@@ -1,0 +1,11 @@
+{
+  "name": "israeli-law",
+  "version": "1.0.0",
+  "description": "Answers on Israeli law in Hebrew and English, filing deadlines and amounts, and Hebrew sample documents. Read-only tools from Kobi Bell Law Firm. General information, not legal advice.",
+  "author": {
+    "name": "Kobi Bell Law Firm",
+    "url": "https://kobibell.com/"
+  },
+  "homepage": "https://kobibell.com/en/israeli-law-tools-in-claude-and-chatgpt.html",
+  "license": "MIT"
+}

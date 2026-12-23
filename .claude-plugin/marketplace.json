@@ -1,0 +1,17 @@
+{
+  "name": "kobibell-legal",
+  "owner": {
+    "name": "Kobi Bell Law Firm",
+    "url": "https://kobibell.com/"
+  },
+  "metadata": {
+    "description": "Tools on Israeli law from Kobi Bell Law Firm"
+  },
+  "plugins": [
+    {
+      "name": "israeli-law",
+      "source": "./claude-plugin",
+      "description": "Answers on Israeli law in Hebrew and English, filing deadlines and amounts, and Hebrew sample documents. Read-only tools from Kobi Bell Law Firm. General information, not legal advice."
+    }
+  ]
+}

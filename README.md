@@ -25,6 +25,11 @@ C.purchaseTax(3000000, P.single_apartment_brackets_ils); // 45538
 
 In the browser, `index.html` loads the same functions. Run the tests with `node test/test.js`.
 
+## Plugins
+
+- **WordPress**: every calculator as a shortcode, source in `wordpress/`, ready zip at https://kobibell.com/machshevonim-lehatmaa.html
+- **Claude**: questions on Israeli law, deadlines and Hebrew sample documents, in `claude-plugin/`. In Claude Code: `/plugin marketplace add kobibell-cmd/israel-legal-calculators`, then `/plugin install israeli-law@kobibell-legal`
+
 ## Accuracy
 
 Results are estimates, not legal advice. Rates change; open an issue with the official source if a figure is out of date.
