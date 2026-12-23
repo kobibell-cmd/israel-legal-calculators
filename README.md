@@ -29,6 +29,8 @@ In the browser, `index.html` loads the same functions. Run the tests with `node 
 
 - **WordPress**: every calculator as a shortcode, source in `wordpress/`, ready zip at https://kobibell.com/machshevonim-lehatmaa.html
 - **Claude**: questions on Israeli law, deadlines and Hebrew sample documents, in `claude-plugin/`. In Claude Code: `/plugin marketplace add kobibell-cmd/israel-legal-calculators`, then `/plugin install israeli-law@kobibell-legal`
+- **Gemini CLI**: `gemini extensions install https://github.com/kobibell-cmd/israel-legal-calculators`
+- **MCP registry**: `io.github.kobibell-cmd/israeli-law` (`server.json`)
 
 ## Accuracy
 
