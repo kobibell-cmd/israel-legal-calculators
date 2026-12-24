@@ -3,7 +3,7 @@
   "name": "io.github.kobibell-cmd/israeli-law",
   "title": "Israeli Law Tools by Kobi Bell Law Firm",
   "description": "Israeli law answers, filing deadline and tax calculators, Hebrew sample documents. Read-only.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://kobibell.com/en/israeli-law-tools-in-claude-and-chatgpt.html",
   "repository": { "url": "https://github.com/kobibell-cmd/israel-legal-calculators", "source": "github" },
   "remotes": [ { "type": "streamable-http", "url": "https://kobibell.com/mcp" } ]

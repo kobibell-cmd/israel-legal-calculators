@@ -21,6 +21,7 @@ function kblc_tools() {
 		'machshevon-agrat-beit-mishpat' => 'מחשבון אגרת בית משפט',
 		'machshevon-bitul-dira-mikablan' => 'מחשבון ביטול דירה מקבלן',
 		'machshevon-dmei-havraa' => 'מחשבון דמי הבראה',
+		'machshevon-gmar-cheshbon' => 'מחשבון גמר חשבון: כמה מגיע לי בסיום העבודה',
 		'machshevon-halanat-sachar' => 'מחשבון הלנת שכר',
 		'machshevon-hatzmada-lamadad' => 'מחשבון הצמדה למדד',
 		'machshevon-heitel-hashbacha' => 'מחשבון היטל השבחה',

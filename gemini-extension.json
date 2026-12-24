@@ -1,6 +1,6 @@
 {
   "name": "israeli-law",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Answers on Israeli law in Hebrew and English, filing deadlines and tax calculators, Hebrew sample documents. General information, not legal advice.",
   "contextFileName": "GEMINI.md",
   "mcpServers": { "israeli-law": { "httpUrl": "https://kobibell.com/mcp" } }
