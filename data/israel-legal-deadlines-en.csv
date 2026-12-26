@@ -1,0 +1,25 @@
+﻿id,situation,period,rule
+ktav-hagana,Statement of claim served on you: filing a statement of defence,60 days,"Generally within 60 days of service (Civil Procedure Regulations, 2018). Court recess days can affect the date."
+ktav-hagana-ktana,Small claim: filing a statement of defence,30 days,Within 30 days of service of the claim.
+ireur,Appeal against a civil judgment,60 days,"Generally within 60 days of service of the judgment. A decision that is not a judgment needs leave to appeal, generally also within 60 days. Court recess days can affect the date."
+atira,Administrative petition against an authority,45 days,Generally within 45 days. Write to the authority first. Court recess days can affect the date.
+arnona-hasaga,Arnona (municipal property tax) charge: objection to the arnona manager,90 days,"Within 90 days of receiving the payment notice (Local Authorities (Appeal on General Arnona) Law, 1976)."
+arnona-arar,Arnona manager's reply: appeal to the appeals committee,30 days,Within 30 days of receiving the reply.
+heitel,Betterment levy assessment: appeal or deciding appraiser,45 days,"Within 45 days of receiving the assessment (Third Schedule, Planning and Building Law)."
+tzav-harisa-minhali,Administrative demolition order: application to cancel,15 days,"Within 15 days of service; posting on the door or an outer wall is service (sections 226 and 228, Planning and Building Law). Filing alone does not stop demolition: ask for a stay together with it (section 254H). An order on finished work can be carried out after seven days (section 222)."
+knas-bniya-bitul,Administrative building fine: request to cancel or to stand trial,30 days,"Within 30 days of service of the notice (Administrative Offences Law, 1985, sections 8(c) and 8A). A request to cancel does not postpone payment."
+knas-bniya-shilum,Administrative building fine: payment,60 days,Within 60 days of service of the notice. Payment does not legalise the building.
+hitnagdut-heter-bniya,Objection to a building permit application with a relief or non-conforming use,15 days,"15 days from publication (section 149, Planning and Building Law). Local committee notices sometimes count from receipt, so file by the earlier date."
+arar-vaada-mekomit,Appeal against a local committee decision on a permit,30 days,"Generally within 30 days of service of the decision, to the district appeals committee (section 152)."
+halana-late,Wages paid late: claim for delay compensation,60 days,Within 60 days of receiving the wages. The labour court may extend up to 90 days.
+halana-unpaid,Wages not paid: claim for delay compensation,1 year,Within one year of the date the wages became delayed. The wages themselves can be claimed for up to seven years.
+likuy-hodaa,Visible defect in a new apartment: notice to the contractor,1 year,Within one year of receiving possession for a defect a reasonable inspection would reveal; a hidden defect soon after it is discovered.
+avoda,Claim for wages or severance pay,7 years,"Most employment claims: seven years. Some rights, such as annual leave redemption, have a shorter period."
+likuy-tviaa,Claim against the contractor for visible construction defects,7 years,"Under case law, generally seven years from receiving possession. Giving the contractor a chance to repair does not stop the clock."
+klali,"Ordinary civil claim: contract, debt or damage",7 years,"Claims not relating to land: generally seven years from when the cause of action arose (Limitation Law, 1958), with exceptions."
+tzavaa-hitnagdut,Objection to probate of a will,14 days,"14 days from publication of the notice in a newspaper and the official gazette (section 67, Succession Law)."
+mas-hasaga,Purchase tax: objection to an assessment,30 days,"Within 30 days of delivery of the assessment, on form 7013 online (section 87, Real Estate Taxation Law)."
+mas-arar,Purchase tax: appeal against the objection decision,30 days,Within 30 days of delivery of the decision (section 88).
+bedek-itum,Waterproofing defect: end of the inspection period,4 years,"4 years from delivery of possession, followed by a three year warranty period."
+bedek-sdakim,Cracks wider than 1.5 mm in non-load-bearing parts,5 years,"Inspection period of 5 years from delivery of possession, followed by a three year warranty period."
+bedek-chipuy,Exterior cladding detaching or crumbling,7 years,"Inspection period of 7 years from delivery of possession, followed by a three year warranty period."

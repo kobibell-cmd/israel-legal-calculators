@@ -75,3 +75,5 @@ Maintained by [Kobi Bell Law Firm](https://kobibell.com/), Modiin and Tel Aviv. 
 338 Hebrew summaries of court rulings and quasi-judicial decisions, by field, each linked to the full analysis on kobibell.com: [browse](https://kobibell-cmd.github.io/israel-legal-calculators/rulings/), [CSV](data/rulings_digest.csv), [JSON](data/rulings_digest.json). Summaries by Kobi Bell Law Firm, CC BY 4.0.
 
 21 amounts awarded in Israeli court rulings (construction defects, late delivery, defamation, breach of contract, labour), each with the court, the date and a link: [CSV](data/court_awards.csv). Not a sample and not a forecast. Explained in Hebrew: [kobibell.com/kama-psku-sachum-psika.html](https://kobibell.com/kama-psku-sachum-psika.html). CC BY 4.0.
+
+Filing and limitation periods in Israel, in English (24 rows: appeals, petitions, objections, demolition orders, wage claims, defects, wills, purchase tax), each with the rule: [CSV](data/israel-legal-deadlines-en.csv). General periods; service date, rest days and court recess can change the last day. Source page: [kobibell.com](https://kobibell.com/en/israel-days-between-dates-calculator.html). CC BY 4.0.
